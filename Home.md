@@ -2,9 +2,9 @@ Media Viewer is a Windows Phone example application implemented with Silverlight
 
 Media Viewer enables the user to explore a list of pictures and music files stored on their device. It's also possible to preview an image, play a music file, and check the details of the selected file on a separate page.
 
-![Picture preview](https://github.com/nokia-developer/media-viewer/raw/master/doc/screenshots/PicturePreview.PNG)&nbsp;
-![Music pivot view](https://github.com/nokia-developer/media-viewer/raw/master/doc/screenshots/MainPage_Music.PNG)&nbsp;
-![Song details](https://github.com/nokia-developer/media-viewer/raw/master/doc/screenshots/SongDetails.PNG)
+![Picture preview](https://github.com/Microsoft/media-viewer/raw/master/doc/screenshots/PicturePreview.PNG)&nbsp;
+![Music pivot view](https://github.com/Microsoft/media-viewer/raw/master/doc/screenshots/MainPage_Music.PNG)&nbsp;
+![Song details](https://github.com/Microsoft/media-viewer/raw/master/doc/screenshots/SongDetails.PNG)
 
 ## Porting from Qt to Windows Phone
 
@@ -34,6 +34,6 @@ The MVVM (Model-View-ViewModel) pattern was used to bind data with particular pa
 
 Below is a comparison of the application main view between the Qt Quick and the Windows Phone version.
 
-![UI comparison](https://github.com/nokia-developer/media-viewer/raw/master/doc/ui-comparison.png)
+![UI comparison](https://github.com/Microsoft/media-viewer/raw/master/doc/ui-comparison.png)
 
 The red squares represent the items with the same role: The list view with list items and the controller for switching between different media types. In Qt Quick version switching between photos, music and video is done with the tab buttons on the tool bar. The Windows Phone version utilizes the Pivot design for switching between pictures and music. The back button in FileList example is placed in the tool bar (green square) according to Symbian design guidelines, where as the back button on Windows Phone is a hardware button. The status bar on Symbian (purple square) is always visible (although the visibility can be changed in application code). On Windows Phone status bar is shown on top of the application layer when the user taps the top end of the screen. Since this Media Viewer example application cannot access the file system, the interactive header and the list heading displaying the current path (blue square) is unnecessary in Windows Phone version.
